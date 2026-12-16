@@ -1,132 +1,141 @@
 {
  "season": 2026,
- "generated_at": "2026-12-09",
+ "generated_at": "2026-12-16",
  "weeks": [
   {
    "week": 1,
    "plays": 1755,
-   "agreement": 0.298,
-   "agreed_epa": 0.0973,
-   "other_epa": 0.0631,
-   "agreed_success": 0.5239,
-   "other_success": 0.4497
+   "agreement": 0.2974,
+   "agreed_epa": 0.1202,
+   "other_epa": 0.0534,
+   "agreed_success": 0.5326,
+   "other_success": 0.4461
   },
   {
    "week": 2,
    "plays": 1771,
-   "agreement": 0.2931,
-   "agreed_epa": 0.1633,
-   "other_epa": 0.014,
-   "agreed_success": 0.5145,
-   "other_success": 0.4313
+   "agreement": 0.2964,
+   "agreed_epa": 0.1744,
+   "other_epa": 0.0086,
+   "agreed_success": 0.5105,
+   "other_success": 0.4326
   },
   {
    "week": 3,
    "plays": 1868,
-   "agreement": 0.2816,
-   "agreed_epa": 0.0746,
-   "other_epa": 0.0663,
-   "agreed_success": 0.5152,
-   "other_success": 0.4523
+   "agreement": 0.2885,
+   "agreed_epa": 0.1076,
+   "other_epa": 0.0528,
+   "agreed_success": 0.5213,
+   "other_success": 0.4492
   },
   {
    "week": 4,
    "plays": 1854,
-   "agreement": 0.294,
-   "agreed_epa": 0.1019,
-   "other_epa": 0.0676,
-   "agreed_success": 0.5083,
-   "other_success": 0.4324
+   "agreement": 0.2934,
+   "agreed_epa": 0.0722,
+   "other_epa": 0.0799,
+   "agreed_success": 0.5074,
+   "other_success": 0.4328
   },
   {
    "week": 5,
    "plays": 1721,
-   "agreement": 0.3161,
-   "agreed_epa": 0.112,
-   "other_epa": 0.0172,
-   "agreed_success": 0.5386,
-   "other_success": 0.4019
+   "agreement": 0.3254,
+   "agreed_epa": 0.1119,
+   "other_epa": 0.0159,
+   "agreed_success": 0.5304,
+   "other_success": 0.404
   },
   {
    "week": 6,
    "plays": 1661,
-   "agreement": 0.3311,
-   "agreed_epa": 0.0956,
-   "other_epa": -0.0202,
-   "agreed_success": 0.5182,
-   "other_success": 0.4068
+   "agreement": 0.3281,
+   "agreed_epa": 0.0877,
+   "other_epa": -0.0159,
+   "agreed_success": 0.5156,
+   "other_success": 0.4086
   },
   {
    "week": 7,
    "plays": 1599,
-   "agreement": 0.2939,
-   "agreed_epa": 0.1288,
-   "other_epa": 0.0876,
-   "agreed_success": 0.5255,
-   "other_success": 0.45
+   "agreement": 0.2896,
+   "agreed_epa": 0.1699,
+   "other_epa": 0.0711,
+   "agreed_success": 0.54,
+   "other_success": 0.4445
   },
   {
    "week": 8,
    "plays": 1596,
-   "agreement": 0.2801,
-   "agreed_epa": 0.0718,
-   "other_epa": 0.021,
-   "agreed_success": 0.519,
-   "other_success": 0.4334
+   "agreement": 0.2769,
+   "agreed_epa": 0.0886,
+   "other_epa": 0.0148,
+   "agreed_success": 0.5204,
+   "other_success": 0.4333
   },
   {
    "week": 9,
    "plays": 1677,
-   "agreement": 0.2779,
-   "agreed_epa": 0.0764,
-   "other_epa": -0.004,
-   "agreed_success": 0.4785,
-   "other_success": 0.4195
+   "agreement": 0.2838,
+   "agreed_epa": 0.0604,
+   "other_epa": 0.0017,
+   "agreed_success": 0.4811,
+   "other_success": 0.418
   },
   {
    "week": 10,
    "plays": 1565,
-   "agreement": 0.3029,
-   "agreed_epa": 0.0781,
-   "other_epa": 0.0815,
-   "agreed_success": 0.5084,
-   "other_success": 0.4326
+   "agreement": 0.3016,
+   "agreed_epa": 0.0911,
+   "other_epa": 0.0758,
+   "agreed_success": 0.5169,
+   "other_success": 0.4291
   },
   {
    "week": 11,
    "plays": 1480,
-   "agreement": 0.302,
-   "agreed_epa": 0.1409,
-   "other_epa": 0.0514,
-   "agreed_success": 0.5347,
-   "other_success": 0.4327
+   "agreement": 0.3,
+   "agreed_epa": 0.1519,
+   "other_epa": 0.0469,
+   "agreed_success": 0.5428,
+   "other_success": 0.4295
   },
   {
    "week": 12,
    "plays": 1783,
-   "agreement": 0.2815,
-   "agreed_epa": 0.1608,
-   "other_epa": -0.0021,
-   "agreed_success": 0.5359,
-   "other_success": 0.4137
+   "agreement": 0.2759,
+   "agreed_epa": 0.1554,
+   "other_epa": 0.0012,
+   "agreed_success": 0.5163,
+   "other_success": 0.4222
   },
   {
    "week": 13,
    "plays": 1555,
-   "agreement": 0.281,
-   "agreed_epa": 0.2111,
-   "other_epa": 0.0256,
-   "agreed_success": 0.5561,
-   "other_success": 0.4052
+   "agreement": 0.2836,
+   "agreed_epa": 0.2297,
+   "other_epa": 0.0176,
+   "agreed_success": 0.5669,
+   "other_success": 0.4004
+  },
+  {
+   "week": 14,
+   "plays": 1728,
+   "agreement": 0.3252,
+   "agreed_epa": 0.142,
+   "other_epa": 0.0699,
+   "agreed_success": 0.5231,
+   "other_success": 0.446
   }
  ],
  "totals": {
   "week": "season",
-  "plays": 21885,
-  "agreement": 0.2947,
-  "agreed_epa": 0.1155,
-  "other_epa": 0.0361,
-  "agreed_success": 0.5211,
-  "other_success": 0.4281
+  "plays": 23613,
+  "agreement": 0.2976,
+  "agreed_epa": 0.1248,
+  "other_epa": 0.0354,
+  "agreed_success": 0.5227,
+  "other_success": 0.4287
  }
 }
